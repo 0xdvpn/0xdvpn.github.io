@@ -1,0 +1,12 @@
+*.vault.json
+*ghostbird.vault.json
+*backup*.zip
+*.zip
+.env
+.env.*
+.vault-password.txt
+.backup-passphrase.txt
+node_modules/
+ghostbird-profile/
+dist/
+.DS_Store

@@ -1,0 +1,1 @@
+{"description":"0xdvpn — DYOR, testnet first. Static website home for devee / 0xdvpn.","name":"0xdvpn.github.io","private":true,"scripts":{"check":"node scripts/check-links.mjs","check-links":"node scripts/check-links.mjs","serve":"python3 -m http.server 8000"},"type":"module","version":"1.0.0"}
